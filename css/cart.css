@@ -293,3 +293,23 @@ body {
   background-color: var(--gold);
   color: white;
 }
+.remove-button {
+  background: none;
+  border: none;
+  font-size: 22px;
+  cursor: pointer;
+  padding: 10px;
+}
+
+.remove-button:hover {
+  transform: scale(1.1);
+}
+
+.cart-product input {
+  width: 55px;
+  padding: 8px;
+  text-align: center;
+  border: 1px solid #d8bd91;
+  border-radius: 6px;
+  font-family: Georgia, serif;
+}
