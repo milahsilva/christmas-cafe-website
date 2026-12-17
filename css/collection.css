@@ -173,3 +173,25 @@
     height: 250px;
   }
 }
+.collection-cart {
+  display: flex;
+  justify-content: center;
+  margin: 40px auto 80px;
+}
+
+.cart-button {
+  background-color: var(--burgundy);
+  color: var(--white);
+  border: 1px solid var(--gold);
+  padding: 15px 45px;
+  border-radius: 30px;
+  font-family: Georgia, serif;
+  font-size: 17px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.cart-button:hover {
+  background-color: var(--gold);
+  color: var(--burgundy);
+}
