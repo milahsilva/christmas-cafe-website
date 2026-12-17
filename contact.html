@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact | Christmas Café</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/contact.css" />
+  </head>
+  <body>
+    <header>
+      <div class="logo">
+        <img src="logo.png" alt="Christmas Café Logo" />
+      </div>
+
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact</a>
+        <a href="order.html">Order</a>
+        <a href="collection.html">Collection</a>
+        <a href="cart.html" class="cart-icon" aria-label="Shopping cart">🛒</a>
+      </nav>
+    </header>
+    <main class="contact-page">
+      <section class="contact-banner">
+        <div class="contact-banner-image">
+          <img
+            src="images/contact-coffee.jpg"
+            alt="Christmas Café hot chocolate and Christmas gift"
+          />
+        </div>
+
+        <div class="contact-banner-content">
+          <p class="contact-subtitle">CHRISTMAS CAFÉ</p>
+
+          <h1>Contact Us</h1>
+
+          <h2>We'd love to hear from you!</h2>
+
+          <div class="contact-details">
+            <div class="contact-detail">
+              <span>✉</span>
+              <p>hello@christmascafe.no</p>
+            </div>
+
+            <div class="contact-detail">
+              <span>☎</span>
+              <p>+47 123 45 678</p>
+            </div>
+
+            <div class="contact-detail">
+              <span>⌖</span>
+              <p>Karl Johans gate 12, 0154 Oslo</p>
+            </div>
+          </div>
+
+          <div class="contact-decoration">❧ 🎀 ❧</div>
+        </div>
+      </section>
+
+      <form class="contact-form" onsubmit="sendMessage(event)">
+        <h2>Send Us a Message</h2>
+
+        <label for="message">Your Message</label>
+
+        <textarea
+          id="message"
+          name="message"
+          placeholder="Write your message here..."
+          required
+        >
+        </textarea>
+
+        <button type="submit">Send Message</button>
+      </form>
+    </main>
+    <footer>
+      <p>© 2026 Christmas Café. All rights reserved.</p>
+      <p>Made with love and Christmas magic.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

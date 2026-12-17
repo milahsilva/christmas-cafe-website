@@ -1,0 +1,111 @@
+/* HOME PAGE - HERO */
+
+.hero {
+  width: 100%;
+  min-height: 650px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+
+  background-image:
+    linear-gradient(rgba(30, 10, 8, 0.2), rgba(30, 10, 8, 0.2)),
+    url("../images/cafe-banner.png");
+
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+
+  color: var(--cream);
+}
+
+.hero-content {
+  width: 90%;
+  max-width: 850px;
+  padding: 30px;
+}
+
+/* SUBTITLE */
+
+.hero-subtitle {
+  font-size: 17px;
+  letter-spacing: 5px;
+  color: #fff4e6;
+  margin-bottom: 12px;
+  text-shadow: 2px 2px 5px #32100d;
+}
+
+/* MAIN TITLE */
+
+.hero h1 {
+  font-size: 75px;
+  font-style: italic;
+  font-weight: normal;
+  color: #fff0d9;
+  margin-bottom: 5px;
+  text-shadow: 3px 3px 8px #32100d;
+}
+
+/* DECORATION */
+
+.hero-decoration {
+  font-size: 35px;
+  margin: 5px 0 15px;
+}
+
+/* DESCRIPTION */
+
+.hero h2 {
+  font-size: 21px;
+  line-height: 1.5;
+  font-weight: normal;
+  letter-spacing: 1px;
+  color: #fff4e6;
+  margin-bottom: 28px;
+  text-shadow: 2px 2px 6px #32100d;
+}
+
+/* BUTTON */
+
+.hero .button {
+  display: inline-block;
+  padding: 14px 35px;
+
+  background-color: var(--burgundy);
+  color: #fff4e6;
+
+  border: 1px solid var(--gold);
+  border-radius: 30px;
+
+  font-size: 17px;
+  text-decoration: none;
+
+  transition: all 0.3s ease;
+}
+
+.hero .button:hover {
+  background-color: var(--gold);
+  color: white;
+  transform: translateY(-3px);
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+  .hero {
+    min-height: 520px;
+  }
+
+  .hero h1 {
+    font-size: 48px;
+  }
+
+  .hero h2 {
+    font-size: 15px;
+  }
+
+  .hero-subtitle {
+    font-size: 13px;
+  }
+}

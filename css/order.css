@@ -1,0 +1,143 @@
+.order-banner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+
+  background-color: var(--cream);
+  border: 3px solid var(--gold);
+  border-radius: 15px;
+  overflow: hidden;
+
+  margin: 35px auto;
+  box-shadow: 0 5px 18px rgba(74, 16, 23, 0.12);
+}
+
+/* LEFT IMAGE */
+
+.order-banner-image {
+  height: 430px;
+  overflow: hidden;
+}
+
+.order-banner-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* RIGHT CONTENT */
+
+.order-banner-content {
+  text-align: center;
+  padding: 35px 25px;
+}
+
+.order-subtitle {
+  color: var(--gold);
+  font-size: 14px;
+  letter-spacing: 4px;
+  margin-bottom: 10px;
+}
+
+.order-banner-content h1 {
+  font-size: 55px;
+  font-style: italic;
+  color: var(--burgundy);
+  margin-bottom: 5px;
+}
+
+.order-banner-content h2 {
+  font-size: 21px;
+  font-weight: normal;
+  color: var(--burgundy);
+  margin-bottom: 35px;
+}
+
+/* ORDER FEATURES */
+
+.order-features {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin-bottom: 35px;
+}
+
+.order-feature {
+  flex: 1;
+  text-align: center;
+}
+
+.order-feature span {
+  display: block;
+  font-size: 40px;
+  margin-bottom: 8px;
+}
+
+.order-feature p {
+  font-size: 15px;
+  color: var(--brown);
+}
+
+/* ORDER BUTTON */
+
+.order-banner-content .button {
+  display: inline-block;
+  padding: 14px 35px;
+  background-color: var(--burgundy);
+  color: var(--cream);
+  border: 1px solid var(--gold);
+  border-radius: 30px;
+  font-size: 17px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.order-banner-content .button:hover {
+  background-color: var(--gold);
+  color: white;
+}
+
+/* ORDER FORM AREA */
+
+.order-page-content {
+  max-width: 900px;
+  margin: 50px auto;
+}
+
+.order-page-content h2 {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+  .order-banner {
+    grid-template-columns: 1fr;
+  }
+
+  .order-banner-image {
+    height: 300px;
+  }
+
+  .order-banner-content h1 {
+    font-size: 42px;
+  }
+
+  .order-banner-content h2 {
+    font-size: 17px;
+  }
+
+  .order-features {
+    gap: 10px;
+  }
+
+  .order-feature span {
+    font-size: 30px;
+  }
+
+  .order-feature p {
+    font-size: 12px;
+  }
+}

@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Our Menu - Christmas Café</title>
+    <link rel="stylesheet" href="css/menu.css" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <header>
+      <div class="logo">
+        <img src="logo.png" alt="Christmas Café Logo" />
+      </div>
+
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact</a>
+        <a href="order.html">Order</a>
+        <a href="collection.html">Collection</a>
+        <a href="cart.html" class="cart-icon" aria-label="Shopping cart">🛒</a>
+      </nav>
+    </header>
+
+    <main class="menu-page">
+      <h1>Our Menu</h1>
+      <p class="menu-subtitle">A little taste of Christmas</p>
+
+      <div class="menu-layout">
+        <section class="menu-category drinks">
+          <h2>☕ Drinks</h2>
+
+          <div class="menu-container">
+            <div class="menu-item">
+              <img src="images/cappuccino.jpg" alt="Cappuccino" />
+
+              <h3>Cappuccino</h3>
+
+              <p>A classic coffee with creamy milk foam.</p>
+
+              <span class="price">45 kr</span>
+
+              <button onclick="leggTilIKurv('Cappuccino', 45)">
+                Add to Cart
+              </button>
+            </div>
+
+            <div class="menu-item">
+              <img src="images/hot-chocolate.jpg" alt="Hot Chocolate" />
+
+              <h3>Hot Chocolate</h3>
+
+              <p>A rich and creamy chocolate, perfect for cold days.</p>
+
+              <span class="price">52 kr</span>
+
+              <button onclick="leggTilIKurv('Hot Chocolate', 52)">
+                Add to Cart
+              </button>
+            </div>
+
+            <div class="menu-item">
+              <img src="images/gingerbread-latte.jpg" alt="Gingerbread Latte" />
+
+              <h3>Gingerbread Latte</h3>
+
+              <p>A festive latte with gingerbread flavor and warm spices.</p>
+
+              <span class="price">54 kr</span>
+
+              <button onclick="leggTilIKurv('Gingerbread Latte', 54)">
+                Add to Cart
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <section class="menu-category sweets">
+          <h2>🧁 Sweets & Treats</h2>
+
+          <div class="menu-container">
+            <div class="menu-item">
+              <img src="images/cinnamon-roll.jpg" alt="Cinnamon Roll" />
+
+              <h3>Cinnamon Roll</h3>
+
+              <p>A soft and fluffy roll with cinnamon and a sweet glaze.</p>
+
+              <span class="price">49 kr</span>
+
+              <button onclick="leggTilIKurv('Cinnamon Roll', 49)">
+                Add to Cart
+              </button>
+            </div>
+
+            <div class="menu-item">
+              <img src="images/christmas-cookies.jpg" alt="Christmas Cookies" />
+
+              <h3>Christmas Cookies</h3>
+
+              <p>Homemade cookies with a festive touch.</p>
+
+              <span class="price">39 kr</span>
+
+              <button onclick="leggTilIKurv('Christmas Cookies', 39)">
+                Add to Cart
+              </button>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <section class="menu-collection-link">
+        <h2>Want to Explore More?</h2>
+        <p>
+          Discover our Christmas Collection, filled with festive gifts and cozy
+          café favorites!
+        </p>
+        <a href="collection.html" class="button">Explore Our Collection </a>
+      </section>
+    </main>
+
+    <footer>
+      <p>© 2026 Christmas Café. All rights reserved.</p>
+      <p>Made with love and Christmas magic.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

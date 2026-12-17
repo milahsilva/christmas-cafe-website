@@ -1,0 +1,185 @@
+.menu-page {
+  max-width: 1400px;
+  margin: 30px auto;
+  padding: 30px;
+  background-color: var(--cream);
+  border: 3px solid var(--gold);
+  border-radius: 12px;
+  box-shadow: 0 5px 18px rgba(74, 16, 23, 0.12);
+}
+
+.menu-page > h1 {
+  font-size: 48px;
+  text-align: center;
+  margin-bottom: 5px;
+  color: var(--burgundy);
+}
+
+.menu-subtitle {
+  text-align: center;
+  color: var(--brown);
+  font-style: italic;
+  margin-bottom: 35px;
+}
+
+/* DRINKS AND SWEETS LAYOUT */
+
+.menu-layout {
+  display: grid;
+  grid-template-columns: 3fr 2fr;
+  gap: 20px;
+}
+
+.menu-category {
+  background-color: var(--white);
+  border: 1px solid #e5cba8;
+  border-radius: 15px;
+  padding: 20px;
+}
+
+.menu-category h2 {
+  display: table;
+  margin: -40px auto 25px;
+  padding: 10px 30px;
+  min-width: 65%;
+  text-align: center;
+  background-color: var(--burgundy);
+  color: var(--cream);
+  border: 1px solid var(--gold);
+  border-radius: 30px;
+  font-size: 23px;
+  font-style: italic;
+  font-weight: normal;
+}
+
+/* PRODUCT GRID */
+
+.menu-container {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.sweets .menu-container {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+/* PRODUCT CARDS */
+
+.menu-item {
+  text-align: center;
+  padding: 8px;
+  background-color: var(--white);
+  border-radius: 12px;
+  transition: transform 0.3s;
+}
+
+.menu-item:hover {
+  transform: translateY(-5px);
+}
+
+.menu-item img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.menu-item h3 {
+  font-size: 20px;
+  margin: 12px 0;
+  color: var(--burgundy);
+}
+
+.menu-item p {
+  font-size: 14px;
+  color: var(--brown);
+  min-height: 65px;
+  margin-bottom: 12px;
+}
+
+.menu-item .price {
+  display: block;
+  width: fit-content;
+  min-width: 105px;
+  margin: 12px auto;
+  padding: 7px 18px;
+  background-color: var(--burgundy);
+  color: var(--cream);
+  border-radius: 25px;
+  font-size: 18px;
+}
+
+.menu-item button {
+  width: 100%;
+  padding: 10px 8px;
+  font-size: 12px;
+}
+
+/* MENU RESPONSIVE DESIGN */
+
+@media (max-width: 1000px) {
+  .menu-layout {
+    grid-template-columns: 1fr;
+    gap: 45px;
+  }
+
+  .menu-page {
+    margin: 20px;
+  }
+}
+
+@media (max-width: 600px) {
+  .menu-page {
+    padding: 20px 12px;
+  }
+
+  .menu-page > h1 {
+    font-size: 35px;
+  }
+
+  .menu-container,
+  .sweets .menu-container {
+    grid-template-columns: 1fr;
+  }
+
+  .menu-item img {
+    height: 220px;
+  }
+
+  .menu-category h2 {
+    font-size: 19px;
+    min-width: 85%;
+  }
+}
+
+.menu-collection-link {
+  text-align: center;
+  padding: 45px 20px;
+  margin: 40px auto;
+}
+
+.menu-collection-link h2 {
+  color: var(--burgundy);
+  margin-bottom: 15px;
+}
+
+.menu-collection-link p {
+  color: #654332;
+  margin-bottom: 25px;
+}
+
+.menu-collection-link .button {
+  display: inline-block;
+  background-color: var(--burgundy);
+  color: var(--white);
+  padding: 15px 35px;
+  border: 1px solid var(--gold);
+  border-radius: 30px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.menu-collection-link .button:hover {
+  background-color: var(--gold);
+}

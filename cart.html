@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Your Cart | Christmas Café</title>
+
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/cart.css" />
+  </head>
+
+  <body>
+    <header>
+      <div class="logo">
+        <a href="index.html">
+          <img src="logo.png" alt="Christmas Café Logo" />
+        </a>
+      </div>
+
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact</a>
+        <a href="order.html">Order</a>
+        <a href="collection.html">Collection</a>
+        <a href="cart.html" class="cart-icon" aria-label="Shopping cart">🛒</a>
+      </nav>
+    </header>
+
+    <main class="cart-page">
+      <h1>Your Cart</h1>
+
+      <div class="cart-decoration">
+        <span></span>
+        ✦
+        <span></span>
+      </div>
+
+      <section class="cart-container">
+        <div class="cart-table">
+          <div class="cart-header">
+            <span>Product</span>
+            <span>Price</span>
+            <span>Quantity</span>
+            <span>Total</span>
+            <span></span>
+          </div>
+
+          <div id="cart-items">
+            <p class="empty-cart">Your cart is empty.</p>
+          </div>
+        </div>
+
+        <div class="cart-total">
+          <h2>Total: <span id="total-price">0 kr</span></h2>
+        </div>
+
+        <div class="cart-actions">
+          <a href="menu.html" class="continue-button"> ← Continue Shopping </a>
+
+          <button
+            type="button"
+            class="checkout-button"
+            onclick="openCheckout()"
+          >
+            Checkout →
+          </button>
+
+          <button
+            type="button"
+            class="checkout-button"
+            onclick="visHandlekurv()"
+          >
+            Se handlekurv
+          </button>
+        </div>
+      </section>
+
+      <!-- Checkout Section -->
+
+      <section
+        id="checkout-section"
+        class="checkout-section"
+        style="display: none"
+      >
+        <h2>Complete Your Order</h2>
+
+        <label for="customer-name">Your Name</label>
+
+        <input type="text" id="customer-name" placeholder="Enter your name" />
+
+        <button type="button" onclick="placeOrder()">Place Order</button>
+      </section>
+    </main>
+
+    <footer>
+      <p>© 2026 Christmas Café. All rights reserved.</p>
+      <p>Made with love and Christmas magic.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
